@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Школа № 17 — Гёте, 177</title>
+<style>
+:root{--bg:#0e1630;--bg2:#16224a;--ink:#f4f1ff;--mute:#a9b4dc;--acc:#ffc247;--acc2:#6ea8ff;--card:rgba(255,255,255,.07);--line:rgba(255,255,255,.16);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1630}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Trebuchet MS",Verdana,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.1;margin:0}
+#c{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+nav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:calc(10px + env(safe-area-inset-top,0px)) 5vw 10px;background:rgba(14,22,48,.72);backdrop-filter:blur(10px)}
+nav b{font-family:Georgia,serif;font-size:18px}nav div{display:flex;gap:18px;overflow-x:auto}
+nav a{color:var(--mute);text-decoration:none;font-size:14px;white-space:nowrap}nav a:hover,a:focus-visible{color:var(--acc);outline:none}
+main{position:relative;z-index:2}
+section{min-height:100vh;padding:110px 6vw 70px;max-width:1100px;margin:auto}
+#hero{display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:12vh}
+#hero h1{font-size:clamp(44px,11vw,120px);max-width:9em}
+#hero p{max-width:30em;color:var(--mute);font-size:19px}
+.btn{display:inline-block;margin:10px 10px 0 0;padding:14px 26px;border-radius:40px;background:var(--acc);color:#1b1500;font-weight:700;text-decoration:none}
+.btn.g{background:none;color:var(--ink);border:1px solid var(--line)}
+h2{font-size:clamp(30px,6vw,52px);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;backdrop-filter:blur(8px);transition:transform .25s}
+.card:hover{transform:translateY(-4px)}
+.card h3{font-size:22px;margin-bottom:8px}.card p{margin:0;color:var(--mute);font-size:15px}
+.stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:30px}
+.stats div{min-width:120px}.stats b{display:block;font:700 44px Georgia,serif;color:var(--acc)}.stats span{color:var(--mute);font-size:14px}
+.tl{border-left:2px solid var(--acc);padding-left:20px}.tl p{margin:0 0 18px}.tl b{color:var(--acc)}
+.contact{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px}
+.contact p{margin:6px 0}.contact a{color:var(--acc2)}
+iframe{width:100%;height:240px;border:0;border-radius:14px;margin-top:16px;background:#222}
+footer{position:relative;z-index:2;text-align:center;padding:30px;color:var(--mute);font-size:13px}
+#hero h1{color:#fff;text-shadow:0 0 6px #fff,0 0 18px #6ea8ff,0 0 42px #6ea8ff,0 0 80px #3d6dff;animation:glow 3s ease-in-out infinite alternate}
+h2,nav b{color:#fff;text-shadow:0 0 6px #fff,0 0 16px #6ea8ff,0 0 34px #3d6dff}
+.stats b,.tl b{text-shadow:0 0 6px #ffe3a0,0 0 18px #ffc247,0 0 40px #ff9d00}
+.stats b{animation:glow2 2.4s ease-in-out infinite alternate}
+@keyframes glow{from{text-shadow:0 0 4px #fff,0 0 12px #6ea8ff,0 0 28px #6ea8ff}to{text-shadow:0 0 8px #fff,0 0 26px #6ea8ff,0 0 60px #6ea8ff,0 0 100px #3d6dff}}
+@keyframes glow2{from{text-shadow:0 0 4px #ffe3a0,0 0 12px #ffc247}to{text-shadow:0 0 8px #ffe3a0,0 0 24px #ffc247,0 0 50px #ff9d00}}
+.scene{position:absolute;right:8vw;top:16vh;width:260px;height:300px;perspective:900px}
+.stack{position:relative;width:100%;height:100%;transform-style:preserve-3d;-webkit-transform-style:preserve-3d;transform:rotateX(-22deg);-webkit-animation:spin 16s linear infinite;animation:spin 16s linear infinite}
+@-webkit-keyframes spin{to{-webkit-transform:rotateX(-22deg) rotateY(360deg)}}
+@keyframes spin{to{transform:rotateX(-22deg) rotateY(360deg)}}
+.bk{position:absolute;left:50%;top:50%;width:180px;height:36px;margin:-18px 0 0 -90px;transform-style:preserve-3d;-webkit-transform-style:preserve-3d;transform:translateY(var(--y)) rotateY(var(--r))}
+.f{position:absolute;display:block;background:var(--c);border:1px solid rgba(0,0,0,.3)}
+.ff,.fb{width:180px;height:36px}.ff{transform:translateZ(60px)}.fb{transform:rotateY(180deg) translateZ(60px);box-shadow:inset 0 0 0 200px rgba(0,0,0,.35)}
+.fl,.fr{width:120px;height:36px;left:30px;box-shadow:inset 0 0 0 200px rgba(0,0,0,.18)}.fr{transform:rotateY(90deg) translateZ(90px)}.fl{transform:rotateY(-90deg) translateZ(90px)}
+.ft{width:180px;height:120px;top:-42px;transform:rotateX(90deg);box-shadow:inset 0 0 0 200px rgba(255,255,255,.22)}
+.globe{position:absolute;left:50%;top:50%;width:120px;height:120px;margin:-60px 0 0 -60px;transform-style:preserve-3d;-webkit-transform-style:preserve-3d;transform:translateY(-100px)}
+.globe i{position:absolute;inset:0;border:2px solid #f4f1ff;border-radius:50%;box-shadow:0 0 14px #6ea8ff}
+.globe i:nth-child(1){transform:rotateY(0)}.globe i:nth-child(2){transform:rotateY(60deg)}.globe i:nth-child(3){transform:rotateY(120deg)}
+@media(max-width:700px){.scene{right:50%;margin-right:-130px;top:70px;transform:scale(.6);transform-origin:top center}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+@media(max-width:600px){nav b{display:none}section{padding-top:90px}}
+</style>
+</head>
+<body>
+<canvas id="c" aria-hidden="true" style="display:none"></canvas>
+<nav><b>Школа № 17</b><div><a href="#about">О школе</a><a href="#programs">Обучение</a><a href="#history">История</a><a href="#contacts">Контакты</a></div></nav>
+<main>
+<section id="hero">
+<div class="scene" aria-hidden="true"><div class="stack"><div class="globe"><i></i><i></i><i></i></div><div class="bk" style="--y:-10px;--r:0deg;--c:#ffc247"><b class="f ff"></b><b class="f fb"></b><b class="f fl"></b><b class="f fr"></b><b class="f ft"></b></div><div class="bk" style="--y:30px;--r:14deg;--c:#6ea8ff"><b class="f ff"></b><b class="f fb"></b><b class="f fl"></b><b class="f fr"></b><b class="f ft"></b></div><div class="bk" style="--y:70px;--r:-10deg;--c:#ff7a8a"><b class="f ff"></b><b class="f fb"></b><b class="f fl"></b><b class="f fr"></b><b class="f ft"></b></div><div class="bk" style="--y:110px;--r:8deg;--c:#7be0b0"><b class="f ff"></b><b class="f fb"></b><b class="f fl"></b><b class="f fr"></b><b class="f ft"></b></div></div></div>
+<h1>Школа № 17 имени Гёте</h1>
+<p>Знания, язык и характер. Обучаем с 1 по 11 класс с углублённым изучением немецкого и английского, робототехники и естественных наук.</p>
+<div><a class="btn" href="#contacts">Записаться на экскурсию</a><a class="btn g" href="#about">Узнать больше</a></div>
+</section>
+<section id="about">
+<h2>О школе</h2>
+<p style="max-width:36em;color:var(--mute)">Мы небольшая школа, где каждого ученика знают по имени. Светлые кабинеты, лаборатории, мастерская 3D-печати и театральная студия расположены в одном здании на улице Гёте, 177.</p>
+<div class="stats">
+<div><b data-n="1150">1150</b><span>учеников</span></div>
+<div><b data-n="78">78</b><span>педагогов</span></div>
+<div><b data-n="96">96</b><span>% поступают в вуз</span></div>
+<div><b data-n="1968">1968</b><span>год основания</span></div>
+</div>
+</section>
+<section id="programs">
+<h2>Что мы преподаём</h2>
+<div class="grid">
+<div class="card"><h3>Языки</h3><p>Немецкий с 1 класса, английский со 2-го. Обмены со школами Германии и сертификаты Goethe-Institut.</p></div>
+<div class="card"><h3>Робототехника и IT</h3><p>Python, 3D-моделирование, сборка роботов. Команда школы участвует в региональных олимпиадах.</p></div>
+<div class="card"><h3>Наука</h3><p>Лаборатории физики, химии и биологии. Проектная работа в 8–11 классах.</p></div>
+<div class="card"><h3>Творчество</h3><p>Театральная студия, хор, художественная мастерская и школьное радио.</p></div>
+<div class="card"><h3>Спорт</h3><p>Два зала, бассейн-партнёр, секции волейбола, плавания и шахмат.</p></div>
+<div class="card"><h3>Продлёнка</h3><p>Группа до 18:00 с обедом, прогулкой и помощью с домашними заданиями.</p></div>
+</div>
+</section>
+<section id="history">
+<h2>Наш путь</h2>
+<div class="tl">
+<p><b>1968</b> — школа открыла двери для первых 400 учеников.</p>
+<p><b>1994</b> — введено углублённое изучение немецкого языка.</p>
+<p><b>2008</b> — открыты лаборатории и компьютерный класс.</p>
+<p><b>2019</b> — школе присвоено имя Гёте.</p>
+<p><b>2024</b> — запущена мастерская 3D-печати и робототехники.</p>
+</div>
+</section>
+<section id="contacts">
+<h2>Контакты</h2>
+<div class="contact">
+<p><b>Адрес:</b> ул. Гёте, 177</p>
+<p><b>Телефон:</b> <a href="tel:+78005550177">+7 (800) 555-01-77</a></p>
+<p><b>Почта:</b> <a href="mailto:school17@example.edu">school17@example.edu</a></p>
+<p><b>Приём:</b> пн–пт, 9:00–17:00. Директор — Анна Сергеевна Ветрова.</p>
+<a class="btn" href="tel:+78005550177">Позвонить</a>
+</div>
+</section>
+</main>
+<footer>© 2026 Школа № 17, ул. Гёте, 177</footer>
+<script>
+(function(){
+try{
+var cv=document.getElementById('c'),mob=innerWidth<700;
+var r=new THREE.WebGLRenderer({canvas:cv,antialias:!mob,alpha:true});
+r.setPixelRatio(Math.min(devicePixelRatio,2));
+var s=new THREE.Scene(),cam=new THREE.PerspectiveCamera(55,1,.1,100);cam.position.z=9;
+s.add(new THREE.AmbientLight(0x8899ff,.6));
+var l=new THREE.PointLight(0xffc247,1.4,50);l.position.set(5,6,6);s.add(l);
+var l2=new THREE.PointLight(0x6ea8ff,1.2,50);l2.position.set(-6,-3,4);s.add(l2);
+var g=new THREE.Group();s.add(g);
+// stack of books
+var cols=[0xffc247,0x6ea8ff,0xff7a8a,0x7be0b0,0xb08cff];
+for(var i=0;i<5;i++){var m=new THREE.Mesh(new THREE.BoxGeometry(3.2-i*.12,.5,2.2),new THREE.MeshStandardMaterial({color:cols[i],roughness:.4,metalness:.2}));
+m.position.set((i%2?.15:-.15),-1.2+i*.55,0);m.rotation.y=(i-2)*.12;g.add(m);}
+// globe
+var gl=new THREE.Mesh(new THREE.IcosahedronGeometry(1.1,2),new THREE.MeshStandardMaterial({color:0xf4f1ff,wireframe:true}));
+gl.position.y=2.2;g.add(gl);
+var ring=new THREE.Mesh(new THREE.TorusGeometry(1.7,.04,12,80),new THREE.MeshStandardMaterial({color:0xffc247}));
+ring.position.y=2.2;ring.rotation.x=1.2;g.add(ring);
+// particles
+var n=mob?400:1200,p=new Float32Array(n*3);
+for(i=0;i<n*3;i++)p[i]=(Math.random()-.5)*40;
+var pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(p,3));
+var pts=new THREE.Points(pg,new THREE.PointsMaterial({color:0xb7c4ff,size:.05}));s.add(pts);
+function rs(){r.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;
+cam.updateProjectionMatrix();g.position.x=innerWidth>800?3.2:0;g.scale.setScalar(innerWidth>800?1:.7);}
+rs();addEventListener('resize',rs);
+var mx=0,my=0,sy=0;
+addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+addEventListener('scroll',function(){sy=scrollY/innerHeight});
+var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function a(t){t*=.001;
+g.rotation.y=calm?.4:t*.35+mx*.8+sy*.9;g.rotation.x=my*.3;
+gl.rotation.y=t*.6;ring.rotation.z=t*.5;
+pts.rotation.y=t*.02+sy*.2;cam.position.y=-sy*1.2;
+r.render(s,cam);requestAnimationFrame(a);}
+requestAnimationFrame(a);
+}catch(e){document.getElementById('c').style.display='none'}
+// counters
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;
+var el=e.target,t=+el.dataset.n,k=0;io.unobserve(el);
+var iv=setInterval(function(){k+=t/40;if(k>=t){k=t;clearInterval(iv)}el.textContent=Math.round(k)},30)})});
+document.querySelectorAll('[data-n]').forEach(function(el){io.observe(el)});
+})();
+</script>
+<script>
+(function(){var st=document.querySelector('.stack');if(!st)return;
+st.style.animation='none';st.style.webkitAnimation='none';
+var a=0,drag=false,lx=0,tilt=-22,v=.5;
+function f(){if(!drag)a+=v;
+var t='rotateX('+tilt+'deg) rotateY('+a+'deg)';st.style.webkitTransform=t;st.style.transform=t;
+requestAnimationFrame(f)}
+var sc=document.querySelector('.scene');
+sc.style.pointerEvents='auto';sc.style.touchAction='pan-y';
+sc.addEventListener('touchstart',function(e){drag=true;lx=e.touches[0].clientX},{passive:true});
+sc.addEventListener('touchmove',function(e){var x=e.touches[0].clientX;a+=(x-lx)*.6;lx=x},{passive:true});
+sc.addEventListener('touchend',function(){drag=false});
+f();})();
+</script>
+</body>
+</html>
